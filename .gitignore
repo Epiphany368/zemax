@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.ZDA
+*.zmx
+*.ZMX
+*.zip
+*.agf
+*.bgf
+*.AGF
+*.BGF
+*.log
+*.tmp
+Thumbs.db
+.DS_Store

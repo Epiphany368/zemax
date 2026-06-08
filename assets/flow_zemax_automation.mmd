@@ -1,0 +1,7 @@
+flowchart LR
+    A["设计指标输入<br/>F/#, FOV, TTL, BFL, CRA"] --> B["Python / ZOS-API<br/>自动连接 Zemax"]
+    B --> C["参数化建模<br/>曲率 / 厚度 / 玻璃 / 孔径"]
+    C --> D["近轴追迹校验<br/>EFL / TTL / BFL"]
+    D --> E["Zemax 优化<br/>DLS + Hammer + 评价函数"]
+    E --> F["批量导出结果<br/>MTF / 点列图 / 公差"]
+    F --> G["设计迭代<br/>减少手工试错"]
